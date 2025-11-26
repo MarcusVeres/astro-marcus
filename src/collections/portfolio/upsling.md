@@ -5,7 +5,7 @@ image: "@images/portfolio/upsling/upsling.jpg"
 # thumbnail: "@images/portfolio/upsling/thumbnail.png"
 tags: ["design", "programming", "web"]
 contentType: "simple"
-order: 4120
+order: 4055
 gridSpan: "default"
 aspectRatio: "golden"
 pubDate: 2014-02-01

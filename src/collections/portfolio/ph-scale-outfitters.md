@@ -5,7 +5,7 @@ image: "@images/portfolio/ph-scale-outfitters/ph-scale.jpg"
 # thumbnail: "@images/portfolio/ph-scale-outfitters/thumbnail.png"
 tags: ["design", "art", "graphics"]
 contentType: "simple"
-order: 4010
+order: 4025
 gridSpan: "default"
 aspectRatio: "golden"
 pubDate: 2010-03-01

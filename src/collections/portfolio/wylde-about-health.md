@@ -5,7 +5,7 @@ image: "@images/portfolio/wylde-about-health/wylde-about-health.jpg"
 # thumbnail: "@images/portfolio/wylde-about-health/thumbnail.png"
 tags: ["design", "web", "programming"]
 contentType: "simple"
-order: 4050
+order: 4060
 gridSpan: "default"
 aspectRatio: "golden"
 pubDate: 2011-10-01

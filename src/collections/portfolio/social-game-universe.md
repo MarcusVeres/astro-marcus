@@ -5,7 +5,7 @@ image: "@images/portfolio/social-game-universe/main.jpg"
 thumbnail: "@images/portfolio/social-game-universe/thumbnail.png"
 tags: ["design", "programming"]
 contentType: "simple"
-order: 4070
+order: 4050
 gridSpan: "default"
 aspectRatio: "golden"
 pubDate: 2012-06-01
