@@ -1,8 +1,8 @@
 ---
 title: "FireGuard"
 description: "Firewall administrative tool to visually display and filter network data packets."
-image: "@images/portfolio/fireguard/main.jpg"
-thumbnail: "@images/portfolio/fireguard/thumbnail.png"
+image: "@images/portfolio/fireguard.jpg"
+# thumbnail: "@images/portfolio/fireguard/thumbnail.png"
 tags: ["design", "programming", "web"]
 contentType: "simple"
 order: 4130

@@ -1,8 +1,8 @@
 ---
 title: "Health is Cool 360"
 description: "Multi-platform desktop application to assist healthcare sales teams with presentations."
-image: "@images/portfolio/health-is-cool-360/main.jpg"
-thumbnail: "@images/portfolio/health-is-cool-360/thumbnail.png"
+image: "@images/portfolio/health-is-cool-360/health-is-cool-360.jpg"
+# thumbnail: "@images/portfolio/health-is-cool-360/thumbnail.png"
 tags: ["design", "programming"]
 contentType: "simple"
 order: 4990

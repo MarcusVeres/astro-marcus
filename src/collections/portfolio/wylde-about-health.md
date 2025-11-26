@@ -1,8 +1,8 @@
 ---
 title: "Wylde About Health"
 description: "Website design and development for world-renowned complementary alternative medicine expert."
-image: "@images/portfolio/wylde-about-health/main.jpg"
-thumbnail: "@images/portfolio/wylde-about-health/thumbnail.png"
+image: "@images/portfolio/wylde-about-health/wylde-about-health.jpg"
+# thumbnail: "@images/portfolio/wylde-about-health/thumbnail.png"
 tags: ["design", "web", "programming"]
 contentType: "simple"
 order: 4050

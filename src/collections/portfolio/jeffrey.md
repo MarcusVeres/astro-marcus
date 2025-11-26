@@ -1,7 +1,7 @@
 ---
 title: "Jeffrey"
 description: "Web development project for Jeffrey. [Add specific project details here]"
-image: "@images/portfolio/jeffrey/jeffrey-1.jpg"
+image: "@images/portfolio/jeffrey/jeffrey-0.jpg"
 tags: ["design", "web", "programming"]
 contentType: "simple"
 order: 7910
