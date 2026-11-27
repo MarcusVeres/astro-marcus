@@ -75,10 +75,10 @@
     {
     "Name": "juice-mobile",
       "Bullets": [
-        "Developed a tech-enhanced running game for corporate team-building.",
-        "Designed and implemented score-keeping and user-management APIs.",
-        "Integrated NFC technology with centralized digital scoreboard via web.",
-        "Ensured pixel-perfect implementation of client-provided interface design."
+        "Developed a high-tech running game for corporate team-building.",
+        "Designed and built score-keeping and user-management APIs.",
+        "Integrated NFC with centralized digital scoreboard via web.",
+        "Ensured pixel-perfect implementation of client-provided design."
       ],
       "Company": "Juice Mobile",
       "Keywords": [
@@ -93,10 +93,10 @@
     {
         "Name": "juice-mobile-2",
       "Bullets": [
-        "Developed interactive mobile ads, browser games, and tracking pixels.",
-        "Produced a client-facing presentation tool for sales and marketing teams.",
-        "Developed, deployed and maintained primary corporate website (WP Engine).",
-        "Prototyped ad concepts (360° AR ads, ice cream delivery, phone-controller)."
+        "Developed interactive ads, browser games, and tracking pixels.",
+        "Produced client-facing tools for sales and marketing teams.",
+        "Developed, deployed and maintained primary corporate website.",
+        "Prototyped ads (360° AR ads, ice cream delivery, phone-controller)."
       ],
       "Company": "Juice Mobile",
       "End": "2017-01",
@@ -153,7 +153,7 @@
         "Implemented forms and interfaces for single-page web applications.",
         "Protyped interface for a web-based desktop publishing application.",
         "Developed REST APIs for apps in Python (Flask) and PHP (Laravel).",
-        "Wrote best practices and technical documentation for other developers."
+        "Wrote best practices and technical documentation for developers."
       ],
       "Company": "Parrot Marketing / Hive Digital",
       "End": "2014-10",
