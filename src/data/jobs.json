@@ -269,6 +269,25 @@
       "Title": "Wantrepreneur"
     },
     {
+      "Name": "rogers",
+      "Bullets": [
+        "Led residential shopping and self-serve products.",
+        "Managed two agile teams while shipping monthly releases.",
+        "Set use-case and naming standards that aligned our department.",
+        "Resolved blockers between dev, QA, design, and architecture.",
+        "Onboarded new hires, and experienced POs joining our team."
+      ],
+      "Company": "Rogers Communications",
+      "End": "Present",
+      "Keywords": [
+        "Agile",
+        "Product Management",
+        "AI"
+      ],
+      "Start": "2026-05",
+      "Title": "Product Owner"
+    },
+    {
       "Name": "works-of-love",
       "BannerAlt": "3D Render of spin-to-win, monitor w/ chrome logo (extension), sneaky mommies website UI, screenshot from QS",
       "Bullets": [

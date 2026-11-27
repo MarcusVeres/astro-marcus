@@ -19,7 +19,8 @@ const sortedJobs = [...jobsData].sort((a, b) => {
 
   const dateA = getComparisonDate(a)
   const dateB = getComparisonDate(b)
-  return dateB - dateA
+  // Tie-break (e.g. multiple "Present" jobs) by most recent start date
+  return (dateB - dateA) || (new Date(b.Start) - new Date(a.Start))
 })
 ---
 
