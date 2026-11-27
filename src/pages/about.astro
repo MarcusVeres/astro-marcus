@@ -13,9 +13,9 @@ import WorkExperience from '../components/sections/WorkExperience.astro'
 import { Image } from 'astro:assets'
 import avatar from '../assets/images/avatar.png'
 
-const pageTitle = "Contact"
+const pageTitle = "About"
 ---
-<BaseLayout pageTitle={`${pageTitle} blog`}>
+<BaseLayout pageTitle={pageTitle}>
 
 
 	<div class="relative overflow-hidden bg-gray-900 isolate">
@@ -62,9 +62,10 @@ const pageTitle = "Contact"
             stupid enough to see your ideas through to the end. I love what
             I do, and I am grateful I get to do it. -->
 
-				<div class="flex items-center mt-10 gap-x-6">
-					<ButtonAura openInNewTab="true" label="Résumé" link="https://www.dropbox.com/scl/fi/rab76i0v93kvyie4i53q0/2025-09-25-one-page-resume.pdf?rlkey=il5dhrait1hhr8mmzpocyuycx&st=095sw1p6&dl=0" />
-					<a href="#cv" class="font-semibold text-white text-sm/6">Learn more about me <span aria-hidden="true">↓</span></a>
+				<div class="flex items-center mt-10 gap-x-3">
+					<ButtonAura openInNewTab="true" label="Résumé" link="https://www.dropbox.com/scl/fi/wsmos134sep56azow9hk6/Marcus-Veres-PM-Resume-2026.pdf?rlkey=npny7v9yx7p6cgs83kkne5g6p&dl=0" />
+					<ButtonAura openInNewTab="true" label="One-Pager" link="https://www.dropbox.com/scl/fi/rab76i0v93kvyie4i53q0/2025-09-25-one-page-resume.pdf?rlkey=il5dhrait1hhr8mmzpocyuycx&st=095sw1p6&dl=0" />
+					<a href="#cv" class="ml-2 font-semibold text-white text-sm/6">Learn more about me <span aria-hidden="true">↓</span></a>
 				</div>
 			</div>
 			<div class="flex max-w-2xl mx-auto mt-16 sm:mt-24 lg:mt-0 lg:mr-0 lg:ml-10 lg:max-w-md lg:flex-none xl:ml-32">
